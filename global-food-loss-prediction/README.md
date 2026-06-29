@@ -150,8 +150,6 @@ See `requirements.txt` for the full list. Key libraries:
 ## Author
 
 **Luniva Shrestha**
-Student ID: 2408028
-Big Data Analytics — Herald College Kathmandu
 
 ---
 
